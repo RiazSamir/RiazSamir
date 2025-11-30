@@ -10,6 +10,14 @@ I work as a Service Desk Analyst wanting to transitioninto cybersecurity, levera
 
 ## Skills
 
+![Network Analysis](https://img.shields.io/badge/Network%20Analysis-%23045777)
+![Windows Admin](https://img.shields.io/badge/Windows%20Administration-%23007acc)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-%238a2be2)
+![Phishing Analysis](https://img.shields.io/badge/Phishing%20Analysis-%23e63946)
+![SIEM Querying](https://img.shields.io/badge/SIEM%20Querying-%233a0ca3)
+![Log Analysis](https://img.shields.io/badge/Log%20Analysis-%230a9396)
+![Incident Response](https://img.shields.io/badge/Incident%20Response-%23f77f00)
+
 
 ## Tools
 ### Network
