@@ -33,5 +33,7 @@ I work as a Service Desk Analyst wanting to transitioninto cybersecurity, levera
 </div>
 
 ## Projects
-Adversary Simulation & Detection Lab 
+[Adversary Simulation & Detection Lab ](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab)
+
+[Automating Splunk With N8N](https://github.com/RiazSamir/Automating-Splunk-with-n8n)
 
