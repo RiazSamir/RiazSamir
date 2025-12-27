@@ -3,10 +3,10 @@
 <a href="https://www.credly.com/users/samir-riaz"><img src ="https://img.shields.io/badge/Credly-1A1A1A?style=for-the-badge&logo=credly&logoColor=FF6B00" /></a>
 
 
-I am an asiring Cyber Security Analyst passionate about deffending systems, analysing threats, and building hands on blue teams skills. Currently advancing through real-world labs and training paths to strengthen my knowledge in detection engineering, incident response, threat hunting, and malware fundamentals.   
+I am an aspiring Cyber Security Analyst passionate about defending systems, analysing threats, and building hands-on blue team skills. Currently advancing through real-world labs and training paths to strengthen my knowledge in detection engineering, incident response, threat hunting, and malware fundamentals.   
 
 ## Objectives
-I work as a Service Desk Analyst wanting to transitioninto cybersecurity, leveraging hands-on technical support experience, security certifications, and practical SOC lab work. Seeking a Security Operations Center role to apply threat detection, incident triage, and security monitoring skills while continuing to develop advanced blue-team capabilities.
+I work as a Service Desk Analyst wanting to transition into cybersecurity, leveraging hands-on technical support experience, security certifications, and practical SOC lab work. Seeking a Security Operations Centre role to apply threat detection, incident triage, and security monitoring skills while continuing to develop advanced blue-team capabilities.
 
 ## Skills
 
@@ -20,6 +20,13 @@ I work as a Service Desk Analyst wanting to transitioninto cybersecurity, levera
 
 
 ## Tools
+
+### Endpoint
+
+![Microsoft Defender for Endpoint](https://img.shields.io/badge/Microsoft%20Defender%20for%20Endpoint-0078D4?style=for-the-badge&logo=microsoftdefender&logoColor=white) ![Microsoft Defender XDR](https://img.shields.io/badge/Microsoft%20Defender%20XDR-005BA1?style=for-the-badge&logo=microsoftdefender&logoColor=white)
+
+
+
 ### Network
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
@@ -28,9 +35,11 @@ I work as a Service Desk Analyst wanting to transitioninto cybersecurity, levera
 </div>
 
 ### SIEM
-<div>
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk">
+  <img src="https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white">
+</p>
+
 
 ## Certifications
 <div>
@@ -41,7 +50,10 @@ I work as a Service Desk Analyst wanting to transitioninto cybersecurity, levera
 </div>
 
 ## Projects
-[Adversary Simulation & Detection Lab ](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab)
 
-[Automating Splunk With N8N](https://github.com/RiazSamir/Automating-Splunk-with-n8n)
+🚀[**30-Day Microsoft Challenge**](https://github.com/RiazSamir/30-Day-Microsoft-Challenge-) - Daily SOC investigations, KQL hunting, detections, reporting.
+
+⚙️[**Automating Splunk with n8n**](https://github.com/RiazSamir/Automating-Splunk-with-n8n) - Built automated triage flows for alerts using n8n & APIs.
+
+🎯[**Adversary Simulation & Detection Lab**](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab) - Built adversary simulation & blue-team detection lab environment.
 
