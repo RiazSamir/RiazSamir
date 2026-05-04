@@ -47,6 +47,7 @@ I work as a Service Desk Analyst wanting to transition into cybersecurity, lever
 <img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
 <img src="https://img.shields.io/badge/-CCNA-0B5FFF?style=for-the-badge&logo=cisco&logoColor=white" />
 <img src="https://img.shields.io/badge/Blue%20Team%20Level%201-1A1A1A?style=for-the-badge&logo=shield&logoColor=white" />
+<img src="https://img.shields.io/badge/CySA%2B-FF0000?style=for-the-badge&logo=CompTIA&logoColor=white" />    
 </div>
 
 ## Projects
