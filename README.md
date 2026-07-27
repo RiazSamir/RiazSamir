@@ -58,5 +58,5 @@ I work as a Service Desk Analyst wanting to transition into cybersecurity, lever
 
 🎯[**Adversary Simulation & Detection Lab**](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab) - Built adversary simulation & blue-team detection lab environment.
 
-📖 [MyDFIR-SOC-Simulator-Reports](https://github.com/RiazSamir/MyDFIR-SOC-Simulator-Reports)
+📖 [SOC-Simulator-Reports](https://github.com/RiazSamir/MyDFIR-SOC-Simulator-Reports)
 
