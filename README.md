@@ -59,4 +59,4 @@ I'm a Desktop Support Engineer transitioning into cybersecurity, aiming for a SO
 
 ⚙️ [**Automating Splunk with n8n**](https://github.com/RiazSamir/Automating-Splunk-with-n8n) - Built automated triage flows for alerts using n8n and APIs.
 
-🎯 [**Adversary Simulation & Detection Lab**](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab) - Built an adversary simulation and blue team detection lab environment.
+🎯 [**Adversary Simulation & Detection Lab**](https://github.com/RiazSamir/Adversary-Simulation-Detection-Lab) - Adversary simulation containing Incident and Alert reports
